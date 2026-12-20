@@ -1,0 +1,9 @@
+{
+  "name": "prompt-roboter",
+  "version": "1.0.0",
+  "description": "Multiplayer-KI-Duell: Beschreibe deinen Roboter in Worten, eine KI lässt ihn kämpfen",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" }
+}
